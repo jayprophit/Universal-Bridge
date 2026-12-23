@@ -1,0 +1,43 @@
+# Fork Intake — Universal-Bridge
+
+**Generated:** 2026-12-23 · **Assigned forks:** 24 · **Provenance:** live GitHub API 2026-12-23
+
+> **Routing + provenance only.** Upstream source code has **not** been vendored or copied. Every entry requires licence, purpose, security and test review before adoption.
+
+## Layers
+
+| Layer | Forks |
+|---|---:|
+| `AUDIO_AND_MUSIC` | 23 |
+| `REFERENCE_AND_LEARNING` | 1 |
+
+## Assigned forks with verified upstream provenance
+
+| Fork | Upstream | Fork head SHA | Layer | Licence | Role / use | Adoption route |
+|---|---|---|---|---|---|---|
+| [clap](https://github.com/jayprophit/clap) | [free-audio/clap](https://github.com/free-audio/clap) | `a47f6badb49d` | `AUDIO_AND_MUSIC` | MIT | CLAP audio plugin standard | Use as DSP, audio I/O, plugin, MIDI, analysis or media-engine reference/dependency; build Aetherius-owned app UX and data model. |
+| [csound](https://github.com/jayprophit/csound) | [csound/csound](https://github.com/csound/csound) | `7231729baa3e` | `AUDIO_AND_MUSIC` | LGPL-2.1 | audio synthesis/DSP engine | Use as DSP, audio I/O, plugin, MIDI, analysis or media-engine reference/dependency; build Aetherius-owned app UX and data model. |
+| [fluidsynth](https://github.com/jayprophit/fluidsynth) | [FluidSynth/fluidsynth](https://github.com/FluidSynth/fluidsynth) | `3bf3d7a7c0d7` | `AUDIO_AND_MUSIC` | LGPL-2.1 | SoundFont synthesizer | Use as DSP, audio I/O, plugin, MIDI, analysis or media-engine reference/dependency; build Aetherius-owned app UX and data model. |
+| [jack2](https://github.com/jayprophit/jack2) | [jackaudio/jack2](https://github.com/jackaudio/jack2) | `17959465a722` | `AUDIO_AND_MUSIC` | GPL-2.0 | low-latency audio/MIDI server | Use as DSP, audio I/O, plugin, MIDI, analysis or media-engine reference/dependency; build Aetherius-owned app UX and data model. |
+| [JUCE](https://github.com/jayprophit/JUCE) | [juce-framework/JUCE](https://github.com/juce-framework/JUCE) | `72782788ce18` | `AUDIO_AND_MUSIC` | NOASSERTION | cross-platform audio/plugin application framework reference | Use as DSP, audio I/O, plugin, MIDI, analysis or media-engine reference/dependency; build Aetherius-owned app UX and data model. |
+| [liblo](https://github.com/jayprophit/liblo) | [radarsat1/liblo](https://github.com/radarsat1/liblo) | `025f277275e6` | `AUDIO_AND_MUSIC` | LGPL-2.1 | audio/music/media engine or workflow reference | Use as DSP, audio I/O, plugin, MIDI, analysis or media-engine reference/dependency; build Aetherius-owned app UX and data model. |
+| [libpd](https://github.com/jayprophit/libpd) | [libpd/libpd](https://github.com/libpd/libpd) | `ba0dc6326290` | `AUDIO_AND_MUSIC` | NOASSERTION | audio/music/media engine or workflow reference | Use as DSP, audio I/O, plugin, MIDI, analysis or media-engine reference/dependency; build Aetherius-owned app UX and data model. |
+| [libremidi](https://github.com/jayprophit/libremidi) | [celtera/libremidi](https://github.com/celtera/libremidi) | `c4cbe48e8ea4` | `AUDIO_AND_MUSIC` | NOASSERTION | modern cross-platform MIDI I/O | Use as DSP, audio I/O, plugin, MIDI, analysis or media-engine reference/dependency; build Aetherius-owned app UX and data model. |
+| [libsamplerate](https://github.com/jayprophit/libsamplerate) | [libsndfile/libsamplerate](https://github.com/libsndfile/libsamplerate) | `0844c208f683` | `AUDIO_AND_MUSIC` | BSD-2-Clause | sample-rate conversion | Use as DSP, audio I/O, plugin, MIDI, analysis or media-engine reference/dependency; build Aetherius-owned app UX and data model. |
+| [libsndfile](https://github.com/jayprophit/libsndfile) | [libsndfile/libsndfile](https://github.com/libsndfile/libsndfile) | `b9103bd48b6c` | `AUDIO_AND_MUSIC` | LGPL-2.1 | audio file I/O | Use as DSP, audio I/O, plugin, MIDI, analysis or media-engine reference/dependency; build Aetherius-owned app UX and data model. |
+| [lilv](https://github.com/jayprophit/lilv) | [lv2/lilv](https://github.com/lv2/lilv) | `4b8f30055fa5` | `AUDIO_AND_MUSIC` | ISC | audio/music/media engine or workflow reference | Use as DSP, audio I/O, plugin, MIDI, analysis or media-engine reference/dependency; build Aetherius-owned app UX and data model. |
+| [link](https://github.com/jayprophit/link) | [Ableton/link](https://github.com/Ableton/link) | `902aef95bf94` | `REFERENCE_AND_LEARNING` | NOASSERTION | purpose not safe to infer from repository name; upstream verification required | Identify upstream owner, exact purpose, license, default branch and unique capability first; then map to a canonical Aetherius/Genesis destination. |
+| [lv2](https://github.com/jayprophit/lv2) | [lv2/lv2](https://github.com/lv2/lv2) | `3c57dae600a5` | `AUDIO_AND_MUSIC` | ISC | open audio plugin standard | Use as DSP, audio I/O, plugin, MIDI, analysis or media-engine reference/dependency; build Aetherius-owned app UX and data model. |
+| [miniaudio](https://github.com/jayprophit/miniaudio) | [mackron/miniaudio](https://github.com/mackron/miniaudio) | `9634bedb5b5a` | `AUDIO_AND_MUSIC` | NOASSERTION | audio/music/media engine or workflow reference | Use as DSP, audio I/O, plugin, MIDI, analysis or media-engine reference/dependency; build Aetherius-owned app UX and data model. |
+| [pipewire](https://github.com/jayprophit/pipewire) | [PipeWire/pipewire](https://github.com/PipeWire/pipewire) | `1cd56b0615bb` | `AUDIO_AND_MUSIC` | NOASSERTION | Linux professional audio/video graph | Use as DSP, audio I/O, plugin, MIDI, analysis or media-engine reference/dependency; build Aetherius-owned app UX and data model. |
+| [portaudio](https://github.com/jayprophit/portaudio) | [PortAudio/portaudio](https://github.com/PortAudio/portaudio) | `a4dbf68c51fd` | `AUDIO_AND_MUSIC` | NOASSERTION | cross-platform audio I/O | Use as DSP, audio I/O, plugin, MIDI, analysis or media-engine reference/dependency; build Aetherius-owned app UX and data model. |
+| [pure-data](https://github.com/jayprophit/pure-data) | [pure-data/pure-data](https://github.com/pure-data/pure-data) | `d9639d2b5573` | `AUDIO_AND_MUSIC` | NOASSERTION | visual audio/DSP patching | Use as DSP, audio I/O, plugin, MIDI, analysis or media-engine reference/dependency; build Aetherius-owned app UX and data model. |
+| [python-rtmidi](https://github.com/jayprophit/python-rtmidi) | [SpotlightKid/python-rtmidi](https://github.com/SpotlightKid/python-rtmidi) | `2640bda101aa` | `AUDIO_AND_MUSIC` | NOASSERTION | audio/music/media engine or workflow reference | Use as DSP, audio I/O, plugin, MIDI, analysis or media-engine reference/dependency; build Aetherius-owned app UX and data model. |
+| [rtaudio](https://github.com/jayprophit/rtaudio) | [thestk/rtaudio](https://github.com/thestk/rtaudio) | `c0a533d7bb16` | `AUDIO_AND_MUSIC` | NOASSERTION | cross-platform realtime audio I/O | Use as DSP, audio I/O, plugin, MIDI, analysis or media-engine reference/dependency; build Aetherius-owned app UX and data model. |
+| [rtmidi](https://github.com/jayprophit/rtmidi) | [thestk/rtmidi](https://github.com/thestk/rtmidi) | `a3233c229493` | `AUDIO_AND_MUSIC` | NOASSERTION | audio/music/media engine or workflow reference | Use as DSP, audio I/O, plugin, MIDI, analysis or media-engine reference/dependency; build Aetherius-owned app UX and data model. |
+| [sfizz](https://github.com/jayprophit/sfizz) | [sfztools/sfizz](https://github.com/sfztools/sfizz) | `f5c6e29f23b8` | `AUDIO_AND_MUSIC` | BSD-2-Clause | audio/music/media engine or workflow reference | Use as DSP, audio I/O, plugin, MIDI, analysis or media-engine reference/dependency; build Aetherius-owned app UX and data model. |
+| [supercollider](https://github.com/jayprophit/supercollider) | [supercollider/supercollider](https://github.com/supercollider/supercollider) | `74e2eb26de44` | `AUDIO_AND_MUSIC` | GPL-3.0 | audio synthesis/DSP language and server | Use as DSP, audio I/O, plugin, MIDI, analysis or media-engine reference/dependency; build Aetherius-owned app UX and data model. |
+| [tracktion_engine](https://github.com/jayprophit/tracktion_engine) | [Tracktion/tracktion_engine](https://github.com/Tracktion/tracktion_engine) | `4536d8a21664` | `AUDIO_AND_MUSIC` | NOASSERTION | DAW/audio engine reference | Use as DSP, audio I/O, plugin, MIDI, analysis or media-engine reference/dependency; build Aetherius-owned app UX and data model. |
+| [vst3sdk](https://github.com/jayprophit/vst3sdk) | [steinbergmedia/vst3sdk](https://github.com/steinbergmedia/vst3sdk) | `3cdf9ca5d1f5` | `AUDIO_AND_MUSIC` | MIT | VST3 plugin/host interfaces | Use as DSP, audio I/O, plugin, MIDI, analysis or media-engine reference/dependency; build Aetherius-owned app UX and data model. |
+
+Machine-readable provenance: `docs/UPSTREAM-PROVENANCE.json` and `docs/FORK-INTAKE.json`.
