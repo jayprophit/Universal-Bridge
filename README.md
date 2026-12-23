@@ -1,5 +1,8 @@
 # Universal Hardware Session Bridge
 
+> **AI assistance disclosure:** This project was built with the assistance of AI coding assistants under the direction and review of Jonathan Powell. AI tools are not authors or copyright holders. See [AI_ASSISTANCE.md](AI_ASSISTANCE.md) and [LICENSE](LICENSE) for details.
+
+
 > **v0.5 pre-release production foundation.** This public repository is proprietary, not open source. See [LICENSE](LICENSE), the legacy boundary in [licenses/LEGACY-LICENSING.md](licenses/LEGACY-LICENSING.md), and the exact implementation status in [docs/PRODUCTION_STATUS.md](docs/PRODUCTION_STATUS.md).
 
 **Version:** 0.5.0 pre-release production foundation
