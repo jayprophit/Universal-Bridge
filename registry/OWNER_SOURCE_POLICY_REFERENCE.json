@@ -1,0 +1,22 @@
+{
+  "schema": "owner-source-policy-reference/v1",
+  "extension_id": "POL-XREPO-0001-OWNER-SOURCE",
+  "repository": "jayprophit/Universal-Bridge",
+  "classification": "OWNER_ORIGINAL_PREDECESSOR",
+  "development_priority": "recovery_and_consolidation",
+  "primary_development_target": false,
+  "github_metadata": {
+    "owner": "jayprophit",
+    "fork": false,
+    "parent_repository": null,
+    "source_repository": null,
+    "default_branch": "main",
+    "archived": false,
+    "license": "NOASSERTION",
+    "visibility": "public",
+    "metadata_observed_at": "2026-12-24"
+  },
+  "authoritative_repository": "jayprophit/Pi-Agent",
+  "authoritative_revision": "7198f6726d80b9416b44902fec06229f0eb7e23b",
+  "status": "published_policy_extension_pending_implementation_and_integration"
+}
