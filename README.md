@@ -3,7 +3,7 @@
 > **AI assistance disclosure:** This project was built with the assistance of AI coding assistants under the direction and review of Jonathan Powell. AI tools are not authors or copyright holders. See [AI_ASSISTANCE.md](AI_ASSISTANCE.md) and [LICENSE](LICENSE) for details.
 
 
-> **v0.5 pre-release production foundation.** This public repository is proprietary, not open source. See [LICENSE](LICENSE), the legacy boundary in [licenses/LEGACY-LICENSING.md](licenses/LEGACY-LICENSING.md), and the exact implementation status in [docs/PRODUCTION_STATUS.md](docs/PRODUCTION_STATUS.md).
+> **v0.5 pre-release production foundation.** Owner-controlled Universal Bridge code is now licensed under AGPL-3.0 for consolidation into Aetherius OS. Earlier CC0 grants and third-party licence obligations remain intact. See [LICENSE](LICENSE), the legacy boundary in [licenses/LEGACY-LICENSING.md](licenses/LEGACY-LICENSING.md), and the exact implementation status in [docs/PRODUCTION_STATUS.md](docs/PRODUCTION_STATUS.md).
 
 **Version:** 0.5.0 pre-release production foundation
 **Reference workflow:** Akai MPC Sample → Windows → Cubase or Reason  
